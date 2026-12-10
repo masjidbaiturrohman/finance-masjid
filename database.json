@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "savedAt": "2026-12-10T22:59:17.771Z",
+    "savedAt": "2026-12-10T23:00:47.115Z",
     "app": "masjid-app"
   },
   "keu": [
@@ -1631,6 +1631,39 @@
       "kat": "Kas Umum",
       "masuk": 963000,
       "keluar": 0
+    },
+    {
+      "id": 1796943588224,
+      "tanggal": "2026-12-04",
+      "minggu": 1,
+      "bulan": "Desember",
+      "tahun": 2026,
+      "ket": "Kotak Amal Jum'at",
+      "kat": "Kas Umum",
+      "masuk": 1082000,
+      "keluar": 0
+    },
+    {
+      "id": 1796943618643,
+      "tanggal": "2026-12-04",
+      "minggu": 1,
+      "bulan": "Desember",
+      "tahun": 2026,
+      "ket": "Air Galon",
+      "kat": "Kas Pembangunan",
+      "masuk": 0,
+      "keluar": 16500
+    },
+    {
+      "id": 1796943646248,
+      "tanggal": "2026-12-10",
+      "minggu": 2,
+      "bulan": "Desember",
+      "tahun": 2026,
+      "ket": "Bisaroh Ngaji Malam Jum'at",
+      "kat": "Kas Pembangunan",
+      "masuk": 0,
+      "keluar": 100000
     }
   ],
   "inv": [
