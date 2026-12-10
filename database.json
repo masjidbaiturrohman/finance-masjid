@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "savedAt": "2026-12-10T22:57:33.865Z",
+    "savedAt": "2026-12-10T22:59:17.771Z",
     "app": "masjid-app"
   },
   "keu": [
@@ -1620,6 +1620,17 @@
       "kat": "Kas Pembangunan",
       "masuk": 0,
       "keluar": 240000
+    },
+    {
+      "id": 1796943556567,
+      "tanggal": "2026-11-27",
+      "minggu": 4,
+      "bulan": "November",
+      "tahun": 2026,
+      "ket": "Kotak Amal Jum'at",
+      "kat": "Kas Umum",
+      "masuk": 963000,
+      "keluar": 0
     }
   ],
   "inv": [
