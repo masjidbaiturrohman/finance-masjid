@@ -1,5 +1,5 @@
 // Data laporan keuangan Masjid Baiturrahman Panjunan
-// Dibuat otomatis pada: 11 Desember 2026 pukul 06.02
+// Dibuat otomatis pada: 11 Desember 2026 pukul 06.07
 // Jangan edit file ini secara manual — generate ulang dari aplikasi
 
 const LAPORAN_DATA = {
@@ -38,7 +38,7 @@ const LAPORAN_DATA = {
       "jumlahTransaksi": 18
     }
   ],
-  "diperbarui": "11 Desember 2026 pukul 06.02",
+  "diperbarui": "11 Desember 2026 pukul 06.07",
   "saldoAwal": 12945289,
   "totalMasuk": 11256000,
   "totalKeluar": 2578900,
