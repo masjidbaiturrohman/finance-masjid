@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "savedAt": "2026-12-30T23:14:01.344Z",
+    "savedAt": "2026-12-30T23:15:18.437Z",
     "app": "masjid-app"
   },
   "keu": [
@@ -1708,6 +1708,17 @@
       "kat": "Rekening Bank",
       "masuk": 0,
       "keluar": 149950
+    },
+    {
+      "id": 1798672452822,
+      "tanggal": "2026-12-24",
+      "minggu": 4,
+      "bulan": "Desember",
+      "tahun": 2026,
+      "ket": "Bisyaroh Ngaji",
+      "kat": "Kas Pembangunan",
+      "masuk": 0,
+      "keluar": 100000
     }
   ],
   "inv": [
