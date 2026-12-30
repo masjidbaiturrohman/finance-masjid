@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "savedAt": "2026-12-30T23:43:41.304Z",
+    "savedAt": "2026-12-30T23:44:58.890Z",
     "app": "masjid-app"
   },
   "keu": [
@@ -1697,17 +1697,6 @@
       "kat": "Kas Umum",
       "masuk": 916000,
       "keluar": 0
-    },
-    {
-      "id": 1798672413347,
-      "tanggal": "2026-12-21",
-      "minggu": 4,
-      "bulan": "Desember",
-      "tahun": 2026,
-      "ket": "Tagihan Wifi",
-      "kat": "Rekening Bank",
-      "masuk": 0,
-      "keluar": 149950
     },
     {
       "id": 1798674220102,
