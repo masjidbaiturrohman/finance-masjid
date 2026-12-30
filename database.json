@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "savedAt": "2026-12-10T23:01:19.866Z",
+    "savedAt": "2026-12-30T23:10:33.137Z",
     "app": "masjid-app"
   },
   "keu": [
@@ -1664,6 +1664,17 @@
       "kat": "Kas Pembangunan",
       "masuk": 0,
       "keluar": 100000
+    },
+    {
+      "id": 1798672231927,
+      "tanggal": "2026-12-16",
+      "minggu": 3,
+      "bulan": "Desember",
+      "tahun": 2026,
+      "ket": "Air Galon",
+      "kat": "Kas Pembangunan",
+      "masuk": 0,
+      "keluar": 16500
     }
   ],
   "inv": [
