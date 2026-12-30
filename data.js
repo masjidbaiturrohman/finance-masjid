@@ -1,5 +1,5 @@
 // Data laporan keuangan Masjid Baiturrahman Panjunan
-// Dibuat otomatis pada: 31 Desember 2026 pukul 06.33
+// Dibuat otomatis pada: 31 Desember 2026 pukul 06.43
 // Jangan edit file ini secara manual — generate ulang dari aplikasi
 
 const LAPORAN_DATA = {
@@ -33,16 +33,16 @@ const LAPORAN_DATA = {
       "kategori": "Kas Pembangunan",
       "saldoAwal": 6677389,
       "masuk": 2775000,
-      "keluar": 116500,
-      "saldoAkhir": 9335889,
-      "jumlahTransaksi": 3
+      "keluar": 266450,
+      "saldoAkhir": 9185939,
+      "jumlahTransaksi": 4
     }
   ],
-  "diperbarui": "31 Desember 2026 pukul 06.33",
+  "diperbarui": "31 Desember 2026 pukul 06.43",
   "saldoAwal": 21622389,
   "totalMasuk": 3691000,
-  "totalKeluar": 116500,
-  "saldoAkhir": 25196889,
+  "totalKeluar": 266450,
+  "saldoAkhir": 25046939,
   "transaksi": [
     {
       "tanggal": "2026-12-16",
@@ -72,13 +72,22 @@ const LAPORAN_DATA = {
       "saldo": 25296889
     },
     {
+      "tanggal": "2026-12-21",
+      "minggu": 4,
+      "kategori": "Kas Pembangunan",
+      "keterangan": "Tagihan Wifi",
+      "masuk": 0,
+      "keluar": 149950,
+      "saldo": 25146939
+    },
+    {
       "tanggal": "2026-12-24",
       "minggu": 4,
       "kategori": "Kas Pembangunan",
       "keterangan": "Bisyaroh Ngaji",
       "masuk": 0,
       "keluar": 100000,
-      "saldo": 25196889
+      "saldo": 25046939
     }
   ],
   "pengumuman": [
